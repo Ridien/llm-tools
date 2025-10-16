@@ -1,0 +1,9 @@
+{
+    "model": "gemini-1.5-pro-exp-0827",
+    "systemInstruction": "",
+    "temperature": 1,
+    "top_p": 0.95,
+    "top_k": 64,
+    "max_output_tokens": 8147,
+    "response_mime_type": "text/plain"
+}
